@@ -1,0 +1,363 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #222;
+  background: #f4f4f4;
+  line-height: 1.5;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+h2 {
+  margin-bottom: 12px;
+  color: #245f27;
+}
+
+/* Cabecalho */
+.cabecalho {
+  background: #347f32;
+}
+
+.cabecalho-conteudo {
+  min-height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  color: white;
+  font-size: 26px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.menu {
+  display: flex;
+  gap: 18px;
+}
+
+.menu a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.menu a:hover {
+  text-decoration: underline;
+}
+
+.menu-botao {
+  display: none;
+  padding: 5px 10px;
+  border: 1px solid white;
+  background: #245f27;
+  color: white;
+  cursor: pointer;
+}
+
+/* Inicio */
+.hero {
+  padding: 60px 0;
+  background: #dcecc5;
+}
+
+.hero h1 {
+  margin-bottom: 15px;
+  color: #245f27;
+  font-size: 38px;
+}
+
+.hero p {
+  margin-bottom: 20px;
+}
+
+.botao {
+  display: inline-block;
+  padding: 9px 18px;
+  border: 1px solid #245f27;
+  background: #347f32;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.botao:hover {
+  background: #245f27;
+}
+
+.secao {
+  padding: 35px 0;
+}
+
+.verde, .contato {
+  background: #e8f1df;
+}
+
+/* Reciclagem */
+.reciclagem-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.subtitulo {
+  margin-bottom: 15px;
+}
+
+.filtros {
+  margin-bottom: 15px;
+}
+
+.filtro {
+  margin: 3px;
+  padding: 6px 11px;
+  border: 1px solid #347f32;
+  background: white;
+  color: #245f27;
+  cursor: pointer;
+}
+
+.filtro.ativo, .filtro:hover {
+  background: #347f32;
+  color: white;
+}
+
+.grade-lixeiras {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.lixeira {
+  padding: 12px;
+  border: 2px solid #555;
+  color: #111;
+}
+
+.lixeira h3 {
+  margin-bottom: 7px;
+}
+
+.lixeira p {
+  font-size: 14px;
+}
+
+.azul { background: #b8d8ff; }
+.vermelha { background: #ffc2c2; }
+.verde-lixeira { background: #bce5bd; }
+.amarela { background: #fff0a8; }
+.marrom { background: #e1c1a4; }
+
+.lixeira.oculta {
+  display: none;
+}
+
+.foto-lixeiras {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border: 2px solid #777;
+}
+
+/* Dicas */
+.dicas-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 20px;
+}
+
+.foto-reciclagem {
+  width: 100%;
+  max-height: 260px;
+  object-fit: cover;
+  border: 2px solid #777;
+}
+
+.grade-dicas {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.dica {
+  padding: 13px;
+  background: white;
+  border: 1px solid #aaa;
+}
+
+.dica span {
+  color: #347f32;
+  font-weight: bold;
+}
+
+.dica h3 {
+  margin: 5px 0;
+}
+
+/* Quiz */
+.quiz-secao {
+  background: #dcecc5;
+}
+
+.quiz {
+  max-width: 650px;
+}
+
+.quiz-progresso {
+  margin: 12px 0;
+}
+
+.quiz-pergunta {
+  margin: 18px 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.quiz-opcoes {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.quiz-opcoes button {
+  padding: 11px;
+  border: 1px solid #347f32;
+  background: white;
+  cursor: pointer;
+}
+
+.quiz-opcoes button:hover {
+  background: #edf5e5;
+}
+
+.quiz-opcoes button.certa {
+  background: #a9d6a5;
+}
+
+.quiz-opcoes button.errada {
+  background: #f2b5b5;
+}
+
+.quiz-resultado {
+  min-height: 25px;
+  margin: 14px 0;
+  font-weight: bold;
+}
+
+.quiz-botao[hidden] {
+  display: none;
+}
+
+/* Contato */
+.contato-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 20px;
+}
+
+.formulario label {
+  display: block;
+  margin: 8px 0 4px;
+  font-weight: bold;
+}
+
+.formulario input, .formulario textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #888;
+  background: white;
+}
+
+.formulario textarea {
+  resize: vertical;
+}
+
+.formulario-aviso {
+  min-height: 25px;
+  margin: 10px 0;
+  color: #245f27;
+  font-weight: bold;
+}
+
+.foto-contato {
+  width: 100%;
+  max-height: 300px;
+  object-fit: contain;
+}
+
+/* Rodape */
+.rodape {
+  padding: 18px 0;
+  background: #245f27;
+  color: white;
+  text-align: center;
+}
+
+@media (max-width: 800px) {
+  .reciclagem-grid, .dicas-grid, .contato-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .cabecalho-conteudo {
+    position: relative;
+  }
+
+  .menu-botao {
+    display: block;
+  }
+
+  .menu {
+    display: none;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    padding: 15px;
+    flex-direction: column;
+    background: #347f32;
+  }
+
+  .menu.aberto {
+    display: flex;
+  }
+
+  .hero {
+    padding: 45px 0;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+
+  .grade-lixeiras, .grade-dicas, .quiz-opcoes {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 380px) {
+  .grade-lixeiras, .grade-dicas, .quiz-opcoes {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 26px;
+  }
+}
